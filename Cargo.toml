@@ -1,11 +1,18 @@
 [package]
 name = "show"
 version = "0.1.0"
-edition.workspace = true
-rust-version.workspace = true
-license.workspace = true
-authors.workspace = true
-repository.workspace = true
+edition = "2021"
+rust-version = "1.75"
+license = "Apache-2.0"
+authors = ["Tamilselvan"]
+repository = "https://github.com/tams3d/rust-journey"
+description = "A fast, lightweight file concatenation utility"
+readme = "README.md"
+keywords = ["cli", "cat", "files", "terminal"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 anyhow = "1.0.105"
+clap = { version = "4.5.61", features = ["derive"] }
+
+[workspace]
